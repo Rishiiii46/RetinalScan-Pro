@@ -260,8 +260,8 @@ This represents a **complete software engineering project** showcasing skills in
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
+- GitHub: Rishiiii46(https://github.com/Rishiiii46)
+- LinkedIn: Rishi Upadhyay(https://www.linkedin.com/in/rishi-upadhyay-783450268/)
 
 ## 🙏 Acknowledgments
 
@@ -273,3 +273,4 @@ This represents a **complete software engineering project** showcasing skills in
 ---
 
 ⭐ **Star this repository if you found it helpful!**
+
